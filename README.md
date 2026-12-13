@@ -216,8 +216,7 @@ I am an **Aspiring Data Analytics Engineer** with a strong mathematical backgrou
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedRadii5&layout=compact&theme=tokyonight&hide_border=true" />
-
+<table> <tr> <td align="center" width="50%"> <img src="https://github-readme-stats.vercel.app/api?username=MohamedRadii5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" /> </td> <td align="center" width="50%"> <img src="https://streak-stats.demolab.com/?user=MohamedRadii5&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> </td> </tr> <tr> <td align="center" colspan="2"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedRadii5&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages" /> </td> </tr> </table>
 </div>
 
 ---
