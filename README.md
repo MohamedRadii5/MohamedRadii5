@@ -63,6 +63,30 @@ Reliable data models, clean and tested transformations, and analysis that links 
 <tr>
 <td>
 
+<table>
+<tr>
+<td>
+
+### 🚲 Bike Store Data Warehouse & Analytics
+
+**End-to-end Data Warehouse turning raw sales data into a business-ready analytical model.**
+
+- Built a **Medallion Architecture** with Bronze, Silver, and Gold layers.
+- Developed **ETL pipelines** to extract, clean, transform, and load source data.
+- Designed a **Star Schema** with fact and dimension tables for analytical reporting.
+- Created **SQL-based analytics** covering sales performance, product analysis, and customer behavior.
+
+![SQL Server](https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-4B5563?style=flat-square)
+![Star Schema](https://img.shields.io/badge/STAR_SCHEMA-4B5563?style=flat-square)
+
+<a href="#"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
+<td>
+
 ### 🌍 Global Retail Insights
 
 **Multi-region retail sales performance and customer segmentation analysis.**
