@@ -216,7 +216,6 @@ I am an **Aspiring Data Analytics Engineer** with a strong mathematical backgrou
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MohamedRadii5&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedRadii5&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
