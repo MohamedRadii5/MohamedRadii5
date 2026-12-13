@@ -17,7 +17,7 @@
 
 ---
 
-## ## 👋 About Me
+## 👋 About Me
 
 I am a **Data Analytics Engineer** who connects business questions to reliable, well-modeled data. With a **B.Sc. in Mathematics (Mansoura University)** and ongoing studies at the **Faculty of Computers and Information**, I bring analytical rigor to every stage of the data lifecycle: understanding what the business needs to decide, designing the data foundation behind it, and delivering insights people can act on.
 
@@ -34,9 +34,6 @@ I am a **Data Analytics Engineer** who connects business questions to reliable, 
 
 **🎯 What I Bring**
 Reliable data models, clean and tested transformations, and analysis that links technical work to measurable business value.
-
-- 🏅 **Certified:** Data Analyst Specialist — Ministry of Communications and Information Technology (MCIT).
-- 🌐 **Portfolio:** [m7mdelmoo.getportify.com](https://m7mdelmoo.getportify.com)
 
 ---
 
