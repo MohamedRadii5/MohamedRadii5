@@ -156,6 +156,9 @@ I am an **Aspiring Data Analytics Engineer** with a strong mathematical backgrou
 <img src="https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SNOWFLAKE-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+<img src="https://img.shields.io/badge/BIGQUERY-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+<img src="https://img.shields.io/badge/REDSHIFT-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white" />
 
 <br/><br/>
 
@@ -166,14 +169,6 @@ I am an **Aspiring Data Analytics Engineer** with a strong mathematical backgrou
 <img src="https://img.shields.io/badge/HADOOP-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
 <img src="https://img.shields.io/badge/DBT-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
 <img src="https://img.shields.io/badge/AIRFLOW-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
-
-<br/><br/>
-
-**Cloud Data Warehouses:**
-<br/>
-<img src="https://img.shields.io/badge/SNOWFLAKE-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
-<img src="https://img.shields.io/badge/BIGQUERY-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-<img src="https://img.shields.io/badge/REDSHIFT-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white" />
 
 <br/>
 
@@ -217,9 +212,7 @@ I am an **Aspiring Data Analytics Engineer** with a strong mathematical backgrou
 <img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 <img src="https://img.shields.io/badge/ANACONDA-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
 
-</div>
-
----
+</div>---
 
 ## 📈 GitHub Stats
 
