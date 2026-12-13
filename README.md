@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I am a **Data Analytics Engineer** who connects business questions to reliable, well-modeled data. With a **B.Sc. in Mathematics (Mansoura University)** and ongoing studies at the **Faculty of Science**, I bring analytical rigor to every stage of the data lifecycle: understanding what the business needs to decide, designing the data foundation behind it, and delivering insights people can act on.
+I am a **Data Analytics Engineer** who connects business questions to reliable, well-modeled data. With a **B.Sc. in Mathematics (Mansoura University)** , I bring analytical rigor to every stage of the data lifecycle: understanding what the business needs to decide, designing the data foundation behind it, and delivering insights people can act on.
 
 **💼 Business Understanding**
 - I start from the decision, not the dataset: defining KPIs, success metrics, and the questions stakeholders actually need answered.
