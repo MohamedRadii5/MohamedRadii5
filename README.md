@@ -149,50 +149,65 @@ I am an **Aspiring Data Analytics Engineer** with a strong mathematical backgrou
 
 <div align="center">
 
-Languages & Databases:
-Show Image Show Image Show Image Show Image Show Image
+**Languages & Databases:**
+<br/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
+<br/><br/>
 
+**Data Engineering & Big Data:**
+<br/>
+<img src="https://img.shields.io/badge/DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/HADOOP-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
+<img src="https://img.shields.io/badge/DBT-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
+<img src="https://img.shields.io/badge/AIRFLOW-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
 
+<br/><br/>
 
-Data Engineering & Big Data:
-Show Image Show Image Show Image Show Image Show Image
+**Cloud Data Warehouses:**
+<br/>
+<img src="https://img.shields.io/badge/SNOWFLAKE-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+<img src="https://img.shields.io/badge/BIGQUERY-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+<img src="https://img.shields.io/badge/REDSHIFT-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white" />
 
+<br/>
 
+`ETL / ELT Pipelines` `Data Warehousing` `Medallion Architecture` `Data Modeling (Star/Snowflake Schema)` `Distributed Computing` `Query Optimization` `Data Lakehouse` `Data Quality & Governance`
 
+<br/><br/>
 
-Cloud Data Warehouses:
-Show Image Show Image Show Image
+**Analytics & BI:**
+<br/>
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SEABORN-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PLOTLY-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
 
+<br/>
 
+`DAX` `Power Query (M)` `NumPy` `Statistical Analysis` `A/B Testing` `Predictive Modeling` `Data Visualization` `Dashboard Design`
 
-ETL / ELT Pipelines Data Warehousing Medallion Architecture Data Modeling (Star/Snowflake Schema) Distributed Computing Query Optimization Data Lakehouse Data Quality & Governance
+<br/><br/>
 
+**AI & Automation:**
+<br/>
+<img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/SCIKIT_LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 
+<br/>
 
+`AI Agent Workflows` `LLM Integration` `Workflow Automation` `Machine Learning Fundamentals`
 
-Analytics & BI:
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+<br/><br/>
 
-
-
-DAX Power Query (M) NumPy Statistical Analysis A/B Testing Predictive Modeling Data Visualization Dashboard Design
-
-
-
-
-AI & Automation:
-Show Image Show Image
-
-
-
-AI Agent Workflows LLM Integration Workflow Automation Machine Learning Fundamentals
-
-
-
-
-Dev & Infrastructure:
-Show Image Show Image Show Image Show Image Show Image Show Image
 **Dev & Infrastructure:**
 <br/>
 <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
