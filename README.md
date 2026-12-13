@@ -1,133 +1,235 @@
-<h2 align="center">Hi, I'm Mohamed Radi</h2>
-<p align="center">
-Aspiring Data Analytics Engineer passionate about transforming data into actionable business insights. Experienced in data modeling, analytics, and reporting to support strategic decision-making and drive business value.
-</p>
+<div align="center">
 
-<p align="center">
-<a href="mailto:m7mdelmoo@gmail.com"><img src="https://img.shields.io/badge/EMAIL-grey?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/mohamedradi5"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://m7mdelmoo.getportify.com"><img src="https://img.shields.io/badge/PORTFOLIO-black?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Mohamed%20Radi&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20Engineer&descAlignY=58&descSize=22" alt="Mohamed Radi banner" />
+
+<a href="https://github.com/MohamedRadii5">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analytics+Engineer;SQL+%7C+Python+%7C+PySpark+%7C+Databricks+%7C+Power+BI;Turning+raw+data+into+actionable+business+insights" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://m7mdelmoo.getportify.com"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-00E08E?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<a href="https://www.linkedin.com/in/mohamedradi5"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:m7mdelmoo@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/MohamedRadii5"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+
+</div>
 
 ---
 
-### About
+## 👋 About Me
 
-Data Analytics Engineer with a strong foundation in SQL, Python, PySpark, Databricks, Power BI, Excel and data warehousing. Experienced in cleaning, transforming, and analyzing data, building analytical solutions, and developing data models to support business reporting and decision-making. Familiar with Data Lakehouse concepts and modern data engineering practices, with hands-on experience working with SQL-based data warehouse projects. Combining data analytics and engineering skills to turn raw data into reliable, actionable business insights.
+I am an **Aspiring Data Analytics Engineer** with a strong mathematical background (**B.Sc. in Mathematics, Mansoura University**), passionate about transforming data into actionable business insights. I have a solid foundation in **SQL, Python, PySpark, Databricks, Power BI, Excel and data warehousing**, with experience in cleaning, transforming and analyzing data, and building data models that support business reporting and decision-making.
 
-### Currently Exploring
+- 🎓 **Academic Foundation:** Mathematics — Faculty of Science, Mansoura University.
+- 🏅 **Certified:** Data Analyst Specialist — Ministry of Communications and Information Technology (MCIT).
+- 🏗️ **Focus:** Data warehousing, Medallion architecture (Bronze / Silver / Gold), and Data Lakehouse concepts.
+- 🌐 **Interactive Portfolio:** [m7mdelmoo.getportify.com](https://m7mdelmoo.getportify.com).
 
-* Distributed Data Processing & Large-scale Analytics using Apache Spark & Databricks
-* Advanced Lakehouse Architectures & Medallion Data Design (Bronze / Silver / Gold)
-* Cloud-native Data Pipeline Optimization & Orchestration
-* AI Workflow Automation using n8n and LLM-driven agents
+### 🔭 Currently Exploring
+
+- ⚡ Distributed data processing & large-scale analytics using **Apache Spark & Databricks**
+- 🏛️ Advanced **Lakehouse** architectures & Medallion data design
+- 🔧 Cloud-native data pipeline optimization & orchestration
+- 🤖 AI workflow automation using **n8n** and LLM-driven agents
 
 ---
 
-### Featured Projects
-### [Bike Store Data Warehouse & Analytics](#)
+## 🚀 Top Featured Projects
 
-Designed and implemented an end-to-end **Data Warehouse** for a bike store, transforming raw sales data into a structured, business-ready analytical model.
+<table>
+<tr>
+<td>
+
+### 🚲 Bike Store Data Warehouse & Analytics
+
+**End-to-end Data Warehouse turning raw sales data into a business-ready analytical model.**
 
 - Built a **Medallion Architecture** with Bronze, Silver, and Gold layers.
 - Developed **ETL pipelines** to extract, clean, transform, and load source data.
 - Designed a **Star Schema** with fact and dimension tables for analytical reporting.
-- Created **SQL-based analytics** to generate actionable business insights.
-- Focused on sales performance, product analysis, customer behavior, and business reporting.
+- Created **SQL-based analytics** covering sales performance, product analysis, and customer behavior.
 
-<p align="left">
-<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" /> 
-</p>  
+![SQL Server](https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-4B5563?style=flat-square)
+![Star Schema](https://img.shields.io/badge/STAR_SCHEMA-4B5563?style=flat-square)
 
-### [Global Retail Insights](#)
-Comprehensive analysis of multi-region retail sales performance and customer segmentation.
-* Built end-to-end data cleaning, SQL transformation scripts, and exploratory analysis.
-* Designed dynamic Power BI dashboards tracking sales metrics and profit margins.
+<a href="#"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<p align="left">
-<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" /> 
-<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
+</td>
+</tr>
+<tr>
+<td>
 
-### [Quick-Commerce Sales & Logistics Analysis](#)
-Analysis, cleaning, and extraction of actionable commercial and logistical insights from a massive dataset (1,000,000 records) of a Quick-Commerce (Q-Commerce) delivery platform.
-Evaluated delivery operations, customer behavior, and financial performance across major Indian cities and top industry platforms.
-Implemented in Python using Pandas, NumPy, Matplotlib, Seaborn, and Plotly.
+### 🌍 Global Retail Insights
 
-<p align="left">
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SEABORN-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PLOTLY-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-</p>
+**Multi-region retail sales performance and customer segmentation analysis.**
 
+- Built end-to-end **data cleaning, SQL transformation scripts**, and exploratory analysis.
+- Designed dynamic **Power BI dashboards** tracking sales metrics and profit margins.
 
+![SQL Server](https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+<a href="#"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 🛵 Quick-Commerce Sales & Logistics Analysis
+
+**Actionable commercial and logistical insights from 1,000,000 records of a Q-Commerce delivery platform.**
+
+- Cleaned and analyzed a massive dataset covering delivery operations, customer behavior, and financial performance across major Indian cities and top industry platforms.
+- Implemented in **Python** using Pandas, NumPy, Matplotlib, Seaborn, and Plotly.
+
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-11557C?style=flat-square&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/SEABORN-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/PLOTLY-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+
+<a href="#"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### Technical Skills
+## 🏅 Education & Certifications
 
-<p align="center"> <img src="https://skillicons.dev/icons?i=py,mysql,postgres,vscode,anaconda,docker,linux,git,github" /> </p>
+<table>
+<tr>
+<td width="33%" valign="top">
 
+#### 🎓 Mansoura University
+**B.Sc. in Mathematics**
+<br/>Faculty of Science
 
-### Data Engineering & Big Data
-<p align="left">
+</td>
+<td width="33%" valign="top">
+
+#### 🏛️ MCIT
+**Data Analyst Specialist**
+<br/>Ministry of Communications and Information Technology
+
+</td>
+<td width="33%" valign="top">
+
+#### 📊 DataCamp
+**Associate Data Analyst in SQL**
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+#### 🐍 Coursera
+**Python for Data Engineering**
+
+</td>
+<td width="33%" valign="top">
+
+#### 🗄️ Maharatech (ITI)
+**SQL Fundamentals**
+
+</td>
+<td width="33%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack & Tooling
+
+<div align="center">
+
+**Languages & Databases:**
+<br/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+<br/><br/>
+
+**Data Engineering & Big Data:**
+<br/>
 <img src="https://img.shields.io/badge/DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
 <img src="https://img.shields.io/badge/HADOOP-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
 <img src="https://img.shields.io/badge/DBT-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
-</p>
+
+<br/>
 
 `ETL / ELT Pipelines` `Data Warehousing` `Medallion Architecture` `Data Modeling (Star/Snowflake Schema)` `Distributed Computing` `Query Optimization` `Data Lakehouse` `Data Quality & Governance`
 
+<br/><br/>
 
-### Analytics, BI & Databases
-<p align="left">
+**Analytics & BI:**
+<br/>
 <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SEABORN-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/PLOTLY-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-</p>
 
-`DAX` `Power Query (M)` `Pandas` `NumPy` `Statistical Analysis` `A/B Testing` `Predictive Modeling` `Data Visualization` `Dashboard Design`
+<br/>
 
+`DAX` `Power Query (M)` `NumPy` `Statistical Analysis` `A/B Testing` `Predictive Modeling` `Data Visualization` `Dashboard Design`
 
-### AI & Automation
-<p align="left">
+<br/><br/>
+
+**AI & Automation:**
+<br/>
 <img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SCIKIT_LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+
+<br/>
 
 `AI Agent Workflows` `LLM Integration` `Workflow Automation` `Machine Learning Fundamentals`
 
-### Dev & Infrastructure
-<p align="left">
+<br/><br/>
+
+**Dev & Infrastructure:**
+<br/>
 <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/ANACONDA-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
+
+</div>
 
 ---
-### Education & Certifications
 
-- **BSc in Mathematics** — Faculty of Science, Mansoura University
-- **Data Analyst Specialist** — Ministry of Communications and Information Technology (MCIT)
-- **Associate Data Analyst in SQL** — DataCamp
-- **Python for Data Engineering** — Coursera
-- **SQL Fundamentals** — Maharatech (ITI)
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MohamedRadii5&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedRadii5&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
 ---
-<p align="center">
+
+<div align="center">
+
 📫 <a href="mailto:m7mdelmoo@gmail.com">Email</a> ·
 <a href="https://www.linkedin.com/in/mohamedradi5">LinkedIn</a> ·
 <a href="https://m7mdelmoo.getportify.com">Portfolio</a> ·
 <a href="https://github.com/MohamedRadii5">GitHub</a>
-</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" />
+
+</div>
