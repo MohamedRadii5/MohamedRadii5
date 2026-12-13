@@ -43,26 +43,24 @@ Reliable data models, clean and tested transformations, and analysis that links 
 <tr>
 <td>
 
-### 🚲 Bike Store Data Warehouse & Analytics
+### 🏛️ Sales Data Warehouse (Snowflake + dbt)
 
-**End-to-end Data Warehouse turning raw sales data into a business-ready analytical model.**
+**Cloud data warehouse that turns raw CRM and ERP data into clean, analytics-ready sales models.**
 
-- Built a **Medallion Architecture** with Bronze, Silver, and Gold layers.
-- Developed **ETL pipelines** to extract, clean, transform, and load source data.
-- Designed a **Star Schema** with fact and dimension tables for analytical reporting.
-- Created **SQL-based analytics** covering sales performance, product analysis, and customer behavior.
+- Designed a **Medallion Architecture (Bronze / Silver / Gold)** on **Snowflake**, with all transformations built and managed in **dbt** (`sales_warehouse` project on `SALES_DB`).
+- Ingested and integrated **CRM and ERP** source tables into a single, consistent model for sales reporting and business analysis.
+- Structured the project into layered, modular dbt models with clear lineage, so each layer has one responsibility: raw, cleaned, and business-ready.
+- Documented the full project and setup in a detailed README.
 
-![SQL Server](https://img.shields.io/badge/MS_SQL_SERVER-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-4B5563?style=flat-square)
-![Star Schema](https://img.shields.io/badge/STAR_SCHEMA-4B5563?style=flat-square)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=databricks&logoColor=white)
+![Medallion](https://img.shields.io/badge/MEDALLION_ARCHITECTURE-4B5563?style=flat-square)
 
-<a href="#"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/MohamedRadii5/sales_dbt_snowflake_WH_pr"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
-<tr>
-<td>
-
 <table>
 <tr>
 <td>
