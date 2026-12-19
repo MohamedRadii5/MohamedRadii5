@@ -236,7 +236,7 @@ Reliable data models, clean and tested transformations, and analysis that links 
 <img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 <img src="https://img.shields.io/badge/ANACONDA-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
 
-</div>---
+</div>
 
 
 
