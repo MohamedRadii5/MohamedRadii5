@@ -241,7 +241,7 @@ Reliable data models, clean and tested transformations, and analysis that links 
 
 
 <div align="center">
-
+## 👋 Let's Connect
 
 <a href="https://mohamed-radi.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-00E08E?style=for-the-badge&logo=vercel&logoColor=black" /></a>
 <a href="https://www.linkedin.com/in/mohamedradi5"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
