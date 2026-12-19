@@ -240,13 +240,6 @@ Reliable data models, clean and tested transformations, and analysis that links 
 
 
 
-<div align="center">
-## 👋 Let's Connect
-
-<a href="https://mohamed-radi.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-00E08E?style=for-the-badge&logo=vercel&logoColor=black" /></a>
-<a href="https://www.linkedin.com/in/mohamedradi5"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:m7mdelmoo@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" />
 
 </div>
